@@ -1,141 +1,232 @@
-# PennyWise – Personal Finance Management Application
+# 💰 PennyWise
 
-PennyWise is a full-stack personal finance management application designed to help users track their income and expenses, manage monthly budgets, monitor savings goals, and keep track of recurring payments and bills.
+### Personal Finance Management Platform
 
-The application provides a centralized dashboard with financial summaries and visual insights to make personal money management easier.
+**Take control of your money. Track smarter. Save better.**
 
-## Live Demo
+PennyWise is a full-stack personal finance management platform that helps users organize their financial activities in one place. It provides tools to track income and expenses, manage monthly budgets, monitor savings goals, and keep track of recurring payments and subscriptions.
 
-- **Frontend:** https://penny-wise-rho.vercel.app/
-- **Backend:** https://pennywise-backend-d17n.onrender.com
-- **Source Code:** https://github.com/snehitha-araveti/PennyWise
+With an interactive dashboard and visual financial summaries, PennyWise makes it easier to understand spending patterns and stay organized with personal finances.
 
-## Features
+<p align="center">
+  <a href="https://penny-wise-rho.vercel.app/"><strong>🌐 Live Application</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/snehitha-araveti/PennyWise"><strong>📂 Source Code</strong></a>
+</p>
 
-### 1. User Authentication
+---
+
+## ✨ Key Features
+
+### 📊 Financial Dashboard
+
+- View total income, expenses, and net cash flow.
+- Monitor recent financial transactions.
+- Visualize income versus expenses.
+- Analyze spending distribution through interactive charts.
+- Get a consolidated overview of financial activity.
+
+### 💳 Transaction Management
+
+- Add income and expense transactions.
+- Organize transactions using categories.
+- View transaction history in a structured interface.
+- Monitor individual transaction amounts and details.
+
+### 🎯 Savings Goals
+
+- Create personalized savings goals.
+- Define target savings amounts.
+- Record contributions towards goals.
+- Track saved amounts and remaining balances.
+- Monitor goal progress through visual indicators.
+
+### 📅 Monthly Budget Management
+
+- Create monthly spending budgets.
+- Allocate budgets to different expense categories.
+- Track actual spending against planned budgets.
+- Monitor budget utilization through progress indicators.
+
+### 🔔 Bills & Subscriptions
+
+- Keep track of recurring bills and subscriptions.
+- Monitor recurring payment amounts.
+- View payment status and payment schedules.
+- Organize regular financial commitments.
+
+### 🔐 User Authentication
 
 - User registration and login.
 - JWT-based authentication.
-- Protected application features for authenticated users.
+- Protected application routes and user-specific financial data.
 
-### 2. Financial Dashboard
+---
 
-- Overview of total income and expenses.
-- Net cash flow summary.
-- Transaction summary.
-- Income and expense visualization.
-- Spending breakdown chart.
+## 🖥️ Application Preview
 
-### 3. Transaction Management
+### 1. Dashboard
 
-- View recent financial transactions.
-- Add income and expense transactions.
-- Organize transactions by category.
-- View transaction details in a structured table.
+The dashboard provides a consolidated view of financial activity, including income, expenses, net cash flow, transaction summaries, and spending visualizations.
 
-### 4. Monthly Budget Management
+![PennyWise Dashboard](screenshots/screenshot14.jpeg)
 
-- Create monthly budgets.
-- Set spending limits for categories.
-- Monitor spending against allocated budgets.
-- View budget utilization through progress indicators.
+### 2. Transaction Management
 
-### 5. Savings Goals
-
-- Create individual savings goals.
-- Set target amounts and track saved amounts.
-- Monitor savings progress.
-- Add contributions towards goals.
-- View goal completion status.
-
-### 6. Bills and Subscriptions
-
-- Track recurring payments.
-- Manage monthly subscriptions and bills.
-- View payment amounts and payment status.
-- Monitor upcoming and recurring expenses.
-
-## Technology Stack
-
-| Layer            | Technologies          |
-| ---------------- | --------------------- |
-| Frontend         | React.js, Vite, CSS   |
-| Backend          | Node.js, Express.js   |
-| Database         | MongoDB Atlas         |
-| ODM              | Mongoose              |
-| Authentication   | JSON Web Tokens (JWT) |
-| HTTP Client      | Axios                 |
-| Charts           | Recharts              |
-| Icons            | Lucide React          |
-| Frontend Hosting | Vercel                |
-| Backend Hosting  | Render                |
-
-## Application Architecture
-
-PennyWise follows a client-server architecture.
-
-```text
-             USER
-               |
-               v
-       React Frontend
-          (Vercel)
-               |
-          HTTP Requests
-               |
-               v
-       Express REST API
-          (Render)
-               |
-        Authentication
-          (JWT)
-               |
-               v
-       Mongoose Models
-               |
-               v
-        MongoDB Atlas
-```
-
-The React frontend communicates with the Express backend through REST APIs. The backend handles application logic, authentication, and database operations using Mongoose. MongoDB Atlas stores the application data.
-
-## Screenshots
-
-### Login
-
-![PennyWise Login](screenshots/screenshot8.jpeg)
-
-### Dashboard
-
-![PennyWise Dashboard](screenshots/screenshot6.jpeg)
-
-### Transaction Management
+Manage income and expense transactions through a structured interface.
 
 ![Transaction Management](screenshots/screenshot5.jpeg)
 
-### Monthly Budgets
+### 3. Monthly Budgets
+
+Set category-wise spending limits and monitor budget utilization.
 
 ![Monthly Budgets](screenshots/screenshot13.jpeg)
 
-### Savings Goals
+### 4. Savings Goals
 
-![Savings Goals](screenshots/screenshot3.jpeg)
+Create financial goals, record contributions, and track progress towards savings targets.
 
-![Savings Goal Details](screenshots/screenshot12.jpeg)
+![Savings Goals](screenshots/screenshot12.jpeg)
 
-### Bills and Subscriptions
+![Savings Goal Details](screenshots/screenshot2.jpeg)
+
+### 5. Bills & Subscriptions
+
+Monitor recurring financial commitments and subscription information.
 
 ![Bills and Subscriptions](screenshots/screenshot11.jpeg)
 
-### Recurring Payments
+### 6. Recurring Payments
+
+View and manage recurring payment information.
 
 ![Recurring Payments](screenshots/screenshot10.jpeg)
 
-## Local Installation and Setup
+### 7. Authentication
+
+A dedicated login interface for accessing the application.
+
+![PennyWise Login](screenshots/screenshot8.jpeg)
+
+---
+
+## 🛠️ Technology Stack
+
+| Layer               | Technologies          |
+| ------------------- | --------------------- |
+| Frontend            | React.js, Vite        |
+| Styling             | CSS                   |
+| Backend             | Node.js, Express.js   |
+| Database            | MongoDB Atlas         |
+| ODM                 | Mongoose              |
+| Authentication      | JSON Web Tokens (JWT) |
+| API Communication   | Axios                 |
+| Data Visualization  | Recharts              |
+| Icons               | Lucide React          |
+| Version Control     | Git, GitHub           |
+| Frontend Deployment | Vercel                |
+| Backend Deployment  | Render                |
+
+---
+
+## 🏗️ System Architecture
+
+PennyWise follows a client-server architecture with a React frontend, Express backend, and MongoDB database.
+
+```text
+                  USER
+                    |
+                    v
+          +-------------------+
+          |   React Frontend  |
+          |      (Vite)       |
+          |     Vercel        |
+          +-------------------+
+                    |
+                    | HTTP / REST API
+                    | Axios
+                    v
+          +-------------------+
+          |  Express Backend  |
+          |     Node.js       |
+          |      Render       |
+          +-------------------+
+                    |
+          +---------+---------+
+          |                   |
+          v                   v
+   +-------------+    +----------------+
+   | JWT         |    | Mongoose ODM   |
+   | Auth        |    | Data Models    |
+   +-------------+    +----------------+
+                             |
+                             v
+                    +----------------+
+                    |  MongoDB Atlas |
+                    | Cloud Database |
+                    +----------------+
+```
+
+### Application Workflow
+
+1. Users interact with the React frontend.
+2. The frontend communicates with backend REST API endpoints.
+3. Express handles incoming requests and application logic.
+4. JWT authentication protects authorized resources.
+5. Mongoose interacts with MongoDB Atlas.
+6. The backend returns responses to the frontend.
+7. React updates the interface with the retrieved information.
+
+---
+
+## 📁 Project Structure
+
+```text
+PennyWise/
+│
+├── client/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── ...
+│   ├── .env.example
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── server.js
+│   ├── package.json
+│   └── .env.example
+│
+├── screenshots/
+│   ├── screenshot1.jpeg
+│   ├── screenshot2.jpeg
+│   ├── ...
+│   └── screenshot14.jpeg
+│
+├── .gitignore
+└── README.md
+```
+
+_Note: The structure above is illustrative. Adjust folder names to match the actual repository._
+
+---
+
+## ⚙️ Local Installation and Setup
 
 ### Prerequisites
 
-- Node.js and npm
+Make sure the following are installed:
+
+- Node.js
+- npm
 - MongoDB local installation or MongoDB Atlas account
 - Git
 
@@ -143,17 +234,19 @@ The React frontend communicates with the Express backend through REST APIs. The 
 
 ```bash
 git clone https://github.com/snehitha-araveti/PennyWise.git
+
 cd PennyWise
 ```
 
-### 2. Set up the backend
+### 2. Configure the backend
 
 ```bash
 cd server
+
 npm install
 ```
 
-Create a `.env` file inside the `server` directory:
+Create a `.env` file in the `server` directory.
 
 ```env
 PORT=5000
@@ -161,7 +254,7 @@ MONGODB_URI=your_mongodb_connection_string
 CLIENT_ORIGIN=http://localhost:5173
 ```
 
-Add your JWT secret using the exact environment variable name expected by the backend code.
+Add the JWT secret and any other required environment variables using the exact names expected by the backend source code.
 
 Start the backend:
 
@@ -169,16 +262,17 @@ Start the backend:
 node server.js
 ```
 
-The backend will run on:
+Backend address:
 
 `http://localhost:5000`
 
-### 3. Set up the frontend
+### 3. Configure the frontend
 
-Open another terminal:
+Open a new terminal:
 
 ```bash
 cd client
+
 npm install
 ```
 
@@ -194,36 +288,69 @@ Start the frontend:
 npm run dev
 ```
 
-The frontend will run on the local Vite development URL, usually:
+Frontend address:
 
 `http://localhost:5173`
 
-## Deployment
+### 4. Access the application
 
-PennyWise is deployed using the following services:
+Open the frontend URL in your browser and register or log in to start using PennyWise.
 
-- **Vercel:** Hosts the React frontend.
-- **Render:** Hosts the Node.js and Express backend.
-- **MongoDB Atlas:** Provides the cloud-hosted database.
+---
 
-Environment variables are configured separately in the hosting platforms to keep application credentials out of the source code.
+## ☁️ Deployment
 
-## Future Enhancements
+PennyWise is deployed using cloud hosting services.
 
-- Financial reports with customizable date ranges.
-- Export transactions as CSV or PDF.
-- Improved recurring payment reminders.
-- Enhanced financial analytics.
-- Mobile-responsive improvements.
+| Component | Platform      | Purpose                     |
+| --------- | ------------- | --------------------------- |
+| Frontend  | Vercel        | Hosts the React application |
+| Backend   | Render        | Hosts the Express REST API  |
+| Database  | MongoDB Atlas | Cloud database storage      |
 
-## Author
+**Live URLs**
+
+- Frontend: https://penny-wise-rho.vercel.app/
+- Backend: https://pennywise-backend-d17n.onrender.com
+
+Environment variables are configured through the respective hosting platforms rather than committed to the repository.
+
+---
+
+## 🔒 Security Considerations
+
+- Sensitive credentials are stored in environment variables.
+- `.env` files are excluded from version control.
+- JWT-based authentication is used for protected resources.
+- CORS is configured to allow the deployed frontend to communicate with the backend.
+- Database access is managed through MongoDB Atlas.
+
+---
+
+## 🚀 Future Enhancements
+
+Potential improvements for future versions include:
+
+- Downloadable financial reports in CSV and PDF formats.
+- Advanced financial analytics and spending trends.
+- Custom date-range reports.
+- Improved bill payment reminders.
+- Enhanced mobile responsiveness.
+- Additional financial insights and personalized summaries.
+
+---
+
+## 👩‍💻 Author
 
 **Snehitha Araveti**
 
 B.Tech – Computer Science and Engineering
 
-- GitHub: https://github.com/snehitha-araveti
+- GitHub: [@snehitha-araveti](https://github.com/snehitha-araveti)
 
 ---
 
-_PennyWise – Making personal finance management simpler and more organized._
+<p align="center">
+  <strong>PennyWise</strong><br>
+  Making personal finance management simpler, smarter, and more organized.
+</p>
